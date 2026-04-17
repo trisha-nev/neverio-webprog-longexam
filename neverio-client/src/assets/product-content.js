@@ -1,0 +1,108 @@
+const products = [
+  {
+    name: 'traditional-uniform',
+    title: 'Traditional Uniform',
+    category: 'Uniforms',
+    price: 'PHP 499',
+    stock: 'In stock',
+    image: 'https://scontent.fmnl9-7.fna.fbcdn.net/v/t39.30808-6/469958669_1312994066808730_5405078896215908282_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=dd6889&_nc_eui2=AeHBTGBzJunDoVVFnviEhVYYBkRU5W-yXjMGRFTlb7JeMyEG1d26QFRG0VAN52o-Eg70tcu1JYCSk7cgfoD2SUUi&_nc_ohc=a3GLCKSfx3wQ7kNvwFU7IFD&_nc_oc=AdqM1F22gPvhK-jDgSzECfUJ09x3cPE5yjE7phCFabd1tbyGAYXzktBuyg6wIOjXHCE&_nc_zt=23&_nc_ht=scontent.fmnl9-7.fna&_nc_gid=8CfHdQ2ZXDeYsICVeumz9A&_nc_ss=7a3a8&oh=00_Af3nUbhGQvNtnANecpN8TwCje0yPomR2d07Sg0nF_jlk7Q&oe=69E87F31',
+    content: [
+      'A classic school uniform set with a crisp blue blouse and pencil skirt.',
+      'The blouse has a structured fit with a pointed collar and short sleeves.',
+      'The skirt is knee-length with a slight A-line shape for comfort and movement.',
+    ],
+  },
+  {
+    name: 'biochemistry-lab-manual',
+    title: 'Biochemistry Laboratory Manual 1st Ed.',
+    category: 'Books',
+    price: 'PHP 1,299',
+    stock: 'In stock',
+    image: 'https://scontent.fmnl9-7.fna.fbcdn.net/v/t39.30808-6/469640782_1312365970204873_9053899519406782050_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=dd6889&_nc_eui2=AeEb2Pi2hcmu8fC4LJRkmp_T7tdWsJhQYPnu11awmFBg-SYljB9xeZ044gv_suQqpec7Y0ytgK16Qi2Nhlm5aYLt&_nc_ohc=vTA48tMXDzIQ7kNvwGAkl0X&_nc_oc=AdoMPnN7aWziy1i8W7bgXDeuLBwaNrRCFkLrFqHrGxwOhStKiwbw8NMCTHjEgGgEAjk&_nc_zt=23&_nc_ht=scontent.fmnl9-7.fna&_nc_gid=srCACfgGvNOlwXMq3-Sx6A&_nc_ss=7a3a8&oh=00_Af0RcHxg8rgRax5FMSL5O6QaQ2TI-qg3bByfJduLMQLNOw&oe=69E88401',
+    content: [
+      'The official biochemistry lab manual for first-year students, covering core experiments and techniques.',
+      'Includes detailed protocols, safety guidelines, and data analysis sections for each experiment.',
+      'A must-have resource for biochemistry students to navigate their lab courses with confidence.',
+    ],
+  },
+  {
+    name: 'striped-shirt',
+    title: 'Striped Shirt',
+    category: 'Apparel',
+    price: 'PHP 599',
+    stock: 'Low stock',
+    image: "https://scontent.fmnl9-7.fna.fbcdn.net/v/t39.30808-6/469640782_1312365970204873_9053899519406782050_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=dd6889&_nc_eui2=AeEb2Pi2hcmu8fC4LJRkmp_T7tdWsJhQYPnu11awmFBg-SYljB9xeZ044gv_suQqpec7Y0ytgK16Qi2Nhlm5aYLt&_nc_ohc=vTA48tMXDzIQ7kNvwGAkl0X&_nc_oc=AdoMPnN7aWziy1i8W7bgXDeuLBwaNrRCFkLrFqHrGxwOhStKiwbw8NMCTHjEgGgEAjk&_nc_zt=23&_nc_ht=scontent.fmnl9-7.fna&_nc_gid=srCACfgGvNOlwXMq3-Sx6A&_nc_ss=7a3a8&oh=00_Af0RcHxg8rgRax5FMSL5O6QaQ2TI-qg3bByfJduLMQLNOw&oe=69E88401",
+    content: [
+      'A casual button-up shirt with a bold stripe pattern in school colors.',
+      'The lightweight cotton fabric is breathable for warm days on campus.',
+      'Features a relaxed fit and short sleeves for easy styling with jeans or skirts.',
+    ],
+  },
+  {
+    name: 'nu-bag-tag',
+    title: 'NU Bag Tag',
+    category: 'Accessories',
+    price: 'PHP 149',
+    stock: 'In stock',
+    image: "https://scontent.fmnl9-6.fna.fbcdn.net/v/t39.30808-6/469494258_1312368613537942_7637345218561107250_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeFTytKaoIZuOnN9TMiokEtxxGmVljdVT4TEaZWWN1VPhI09BHLYIYMcwFoy2YzfdRSE6kWfHE9Ob2BBWzteMsZk&_nc_ohc=B-LuG___LRQQ7kNvwGS2P_D&_nc_oc=AdolZGrtTH-FFiVvvSPDNM186V9A5-_0jV04Y0t9nZFgTMaz-KGiQM3NTBmfvLffml0&_nc_zt=23&_nc_ht=scontent.fmnl9-6.fna&_nc_gid=SeUOTqWzLjHZbxIBLlB3Qw&_nc_ss=7a3a8&oh=00_Af3Tfv28jWonOZ75lstkl7eRKhgbOmlbX9f9AvfbVj8DOw&oe=69E87314",
+    content: [
+      'A durable bag tag with the NU logo, perfect for backpacks, tote bags, or luggage.',
+      'Made from sturdy materials to withstand daily use and keep your belongings identifiable.',
+      'A simple accessory that adds a touch of school spirit to your everyday carry.',
+    ],
+  },
+  {
+    name: 'hoodie-jacket',
+    title: 'Hoodie Jacket',
+    category: 'Apparel',
+    price: 'PHP 1,199',
+    stock: 'Preorder',
+    image: "https://scontent.fmnl9-7.fna.fbcdn.net/v/t39.30808-6/469927884_1312988576809279_8073713479595509478_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeFLg7O6bkLedyFNrVJ1JPr9RgEQafO_QXFGARBp879BcfilPRq4ZHXSFEtZerW2rEe4Fh3_YZrTL0VRuH_hhfAP&_nc_ohc=OxnrkSagvXAQ7kNvwG3CEhw&_nc_oc=AdoEIeYH_XRZiDvdnOQKdbedsRadl54wzeNFYucNJHPEXcEgyYG-odNv9pmO9cJGvMU&_nc_zt=23&_nc_ht=scontent.fmnl9-7.fna&_nc_gid=hfQLMlTOUjLBVh7k5x1jfA&_nc_ss=7a3a8&oh=00_Af3E1IodA9fyZs3i5mH6gezD97Y2vY0AMeJ8rCFSHQPppQ&oe=69E86BC5",
+    content: [
+      'A soft everyday hoodie with a relaxed fit for classrooms, commute days, and weekends.',
+      'The heavy cotton blend keeps structure while staying comfortable for regular wear.',
+      'Available through preorder so sizes can be reserved before release.',
+    ],
+  },
+  {
+    name: 'nursing-uniform',
+    title: 'Nursing Uniform',
+    category: 'Uniforms',
+    price: 'PHP 899',
+    stock: 'In stock',
+    image: "https://scontent.fmnl9-1.fna.fbcdn.net/v/t39.30808-6/469827450_1312994046808732_4004624441660453248_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=dd6889&_nc_eui2=AeHDcyCzcSDZWAeBksuKWI4p9-fsBGEBP9r35-wEYQE_2o8mQi-WVc4yQt7GRKYkuoA3IsTJeO4XlbBpXrBOgAQ4&_nc_ohc=82Rj4njwmfcQ7kNvwHp1ObA&_nc_oc=Ado3OKl4i5xbOH6MF0EfcXN0sSiUqpkkxsr7YGnc69B2WcX5YjbLFeQxXy64NrYS4f0&_nc_zt=23&_nc_ht=scontent.fmnl9-1.fna&_nc_gid=MmLLTx5Bq93AE7l68P2ixw&_nc_ss=7a3a8&oh=00_Af2ULiuX-JP0mYPGcQLoFneLOciM6PNidxLiiBERJjcs7w&oe=69E86862",
+    content: [
+      'A professional nursing uniform set with a crisp white top and matching pants.',
+      'The top features a structured fit with a pointed collar and short sleeves for comfort.',
+      'The pants have a straight-leg cut with an elastic waistband for ease of movement during long shifts.',
+    ],
+  },
+  {
+    name: 'id-lanyard-set',
+    title: 'ID Lanyard Set',
+    category: 'Accessories',
+    price: 'PHP 179',
+    stock: 'In stock',
+    image: "https://scontent.fmnl9-6.fna.fbcdn.net/v/t39.30808-6/472759894_1331728938268576_7780814197135623156_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeH2-pwnusKDzc5w8BDA_CmbRqzdDlKFd29GrN0OUoV3b0Uh0KFbYjq2kks_uJyrm__14NoXi9f1o7WPVIB9oy7n&_nc_ohc=5QzYRKZfIDsQ7kNvwFUibLq&_nc_oc=AdpkgpG7T7XC-wjYWW6piiRJQkuB-TLEy7jAnK5oaNJ7NmsTudqOU969cY4msKcNeFY&_nc_zt=23&_nc_ht=scontent.fmnl9-6.fna&_nc_gid=hJXyCuYG1c5JOZRFhIbBhA&_nc_ss=7a3a8&oh=00_Af0h9-bRY0plyU5M6TAfbpkYPSruCwK-szC4vyuWB2P1aQ&oe=69E871E0",
+    content: [
+      'A durable lanyard and card holder set for IDs, access cards, and small passes.',
+      'The clip is easy to detach when scanning or presenting credentials.',
+      'Simple enough for daily use and sturdy enough for a full semester.',
+    ],
+  },
+  {
+    name: 'pharmaceutical-organic-medicinal-laboratory-manual',
+    title: 'Pharmaceutical Organic Medicinal Laboratory Manual',
+    category: 'Books',
+    price: 'PHP 1,499',
+    stock: 'In stock',
+    image: "https://scontent.fmnl9-5.fna.fbcdn.net/v/t39.30808-6/469651897_1312366103538193_5944962767892549182_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=dd6889&_nc_eui2=AeEZa_EVR0WyhlRUYZIYHScsTANe_RUCCCpMA179FQIIKvVFZjK5mPf3JRQ9XqFFp2cHFrIWQD1YASvH0jJDV97o&_nc_ohc=WMHI1DXTI90Q7kNvwHcaaRK&_nc_oc=AdrSOkToEBZe_n0SmJxVI5DEl5nf7M-ZK26kkmMEYr5NsPBsOlEUg5BkSykiy08c2e0&_nc_zt=23&_nc_ht=scontent.fmnl9-5.fna&_nc_gid=vB4wKWtZWQj5Vu-jWJo-SA&_nc_ss=7a3a8&oh=00_Af1KfJXGUx4zPQ6923i9Wwxsl9ExSxfCVYDrVCHynVFt3w&oe=69E88662",
+    content: [
+      'The official laboratory manual for pharmaceutical organic medicinal courses, covering essential experiments and techniques.',
+      'Includes detailed protocols, safety guidelines, and data analysis sections for each experiment.',
+      'An indispensable resource for pharmacy students to excel in their organic medicinal lab courses.',
+    ],
+  },
+];
+
+export default products;
